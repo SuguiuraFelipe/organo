@@ -1,0 +1,13 @@
+.banner-rodape img {
+    width: 100%;
+    display: block;
+    margin-top: 120px;
+}
+
+.logo {
+    position: absolute;
+    top: 4115px;
+    left: 950px;
+    height: 100px;
+    width: auto;
+}
